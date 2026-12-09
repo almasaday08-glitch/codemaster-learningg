@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeMaster — Бағдарламалау академиясы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">&lt;/&gt;</span><span>Code<span class="accent">Master</span><small>PROGRAMMING ACADEMY</small></span></a>
+      <div class="side-label">МӘЗІР</div>
+      <button class="nav-link active" data-page="home"><span>⌂</span> Басты бет</button>
+      <button class="nav-link" data-page="courses"><span>▤</span> Курстар</button>
+      <button class="nav-link" data-page="practice"><span>⌨</span> Практика</button>
+      <button class="nav-link" data-page="quiz"><span>✧</span> Тест</button>
+      <button class="nav-link" data-page="progress"><span>▥</span> Менің нәтижем</button>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">?</div><b>Көмек керек пе?</b><p>Бағдарламалауды өз қарқыныңмен үйрен.</p><button id="aboutBtn">Сайт туралы</button></div>
+        <div class="profile"><div class="avatar">О</div><div><b>Оқушы</b><small>Бастаушы деңгей</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand">Code<span class="accent">Master</span></div>
+        <div class="breadcrumb">Оқу платформасы <span>/</span> <b id="crumb">Басты бет</b></div>
+        <div class="top-actions"><span class="status-dot"></span><span>Оқу режимі</span><button class="icon-btn" title="Хабарламалар">♧</button></div>
+      </header>
+
+      <section id="home" class="page active">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="spark">✦</span> БАҒДАРЛАМАЛАУДЫ БҮГІН БАСТА</div>
+            <h1>Код жазуды үйрен.<br><span>Болашағыңды құр.</span></h1>
+            <p>C, C++ және C# тілдерін қарапайым сабақтар, практикалық тапсырмалар және тесттер арқылы меңгер.</p>
+            <button class="primary-btn" data-go="courses">Курстарды бастау <span>→</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="code-window"><div class="window-top"><i></i><i></i><i></i><span>main.cpp</span></div><pre><span class="purple">#include</span> <span class="green">&lt;iostream&gt;</span>
+<span class="purple">int</span> main() {
+  <span class="blue">std::cout</span> &lt;&lt; <span class="orange">"Hello, world!"</span>;
+  <span class="purple">return</span> <span class="yellow">0</span>;
+}</pre><div class="code-footer"><span>● Код дайын</span><span>C++</span></div></div>
+            <div class="floating-tag tag-c">C</div><div class="floating-tag tag-cpp">C++</div><div class="floating-tag tag-cs">C#</div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">ӨЗ ЖОЛЫҢДЫ ТАҢДА</div><h2>Бағдарламалау курстары</h2></div><button class="text-btn" data-go="courses">Барлық курстар <span>→</span></button></div>
+        <div class="course-grid">
+          <article class="course-card c-card"><div class="course-top"><span class="language-icon">C</span><span class="level">БАСТАУШЫ</span></div><h3>C тілі</h3><p>Бағдарламалаудың іргетасын үйрен: айнымалылар, шарттар, циклдер және функциялар.</p><div class="course-meta"><span>📚 6 сабақ</span><span>⏱ 3 сағат</span></div><div class="progress-line"><i id="progress-c"></i></div><button class="outline-btn" data-course="c">Курсты ашу <span>→</span></button></article>
+          <article class="course-card cpp-card"><div class="course-top"><span class="language-icon">C++</span><span class="level">БАСТАУШЫ</span></div><h3>C++ тілі</h3><p>C негізінде дамыған тіл: объектілер, массивтер, функциялар және STL ұғымдары.</p><div class="course-meta"><span>📚 6 сабақ</span><span>⏱ 4 сағат</span></div><div class="progress-line"><i id="progress-cpp"></i></div><button class="outline-btn" data-course="cpp">Курсты ашу <span>→</span></button></article>
+          <article class="course-card cs-card"><div class="course-top"><span class="language-icon">C#</span><span class="level">БАСТАУШЫ</span></div><h3>C# тілі</h3><p>.NET экожүйесіне кіріспе: типтер, шарттар, циклдер және кластар.</p><div class="course-meta"><span>📚 6 сабақ</span><span>⏱ 4 сағат</span></div><div class="progress-line"><i id="progress-cs"></i></div><button class="outline-btn" data-course="cs">Курсты ашу <span>→</span></button></article>
+        </div>
+        <div class="bottom-grid">
+          <div class="panel today-panel"><div><div class="eyebrow">БҮГІНГІ МАҚСАТ</div><h3>Кішкентай қадам — үлкен нәтиже</h3><p>Күн сайын бір сабақ оқып, біліміңді практикада бекіт.</p></div><div class="target-ring"><b>1</b><small>сабақ</small></div></div>
+          <div class="panel stat-panel"><div class="stat-icon">✧</div><div><small>Жалпы сабақтар</small><b>18</b><span>3 курс бойынша</span></div><div class="stat-icon">⌘</div><div><small>Тілдер саны</small><b>3</b><span>C · C++ · C#</span></div></div>
+        </div>
+      </section>
+
+      <section id="courses" class="page">
+        <div class="page-title"><div class="eyebrow">БІЛІМ АЛУДЫ БАСТА</div><h1>Барлық курстар</h1><p>Өзіңе ұнаған бағдарламалау тілін таңдап, сабақтарды ретімен өт.</p></div>
+        <div class="course-grid course-grid-large">
+          <article class="course-card c-card"><div class="course-top"><span class="language-icon">C</span><span class="level">6 САБАҚ</span></div><h3>C тілі</h3><p>Алгоритмдік ойлау мен бағдарламалау негіздерін меңгер.</p><ul class="lesson-preview"><li>Кіріспе және алғашқы бағдарлама</li><li>Айнымалылар мен деректер типтері</li><li>Шартты операторлар</li></ul><button class="primary-btn full" data-course="c">Оқуды бастау →</button></article>
+          <article class="course-card cpp-card"><div class="course-top"><span class="language-icon">C++</span><span class="level">6 САБАҚ</span></div><h3>C++ тілі</h3><p>Бағдарламалаудың кең мүмкіндіктерін және ООП негіздерін үйрен.</p><ul class="lesson-preview"><li>C++ және алғашқы бағдарлама</li><li>Айнымалылар мен енгізу/шығару</li><li>Шарттар мен циклдер</li></ul><button class="primary-btn full" data-course="cpp">Оқуды бастау →</button></article>
+          <article class="course-card cs-card"><div class="course-top"><span class="language-icon">C#</span><span class="level">6 САБАҚ</span></div><h3>C# тілі</h3><p>Заманауи қосымшаларға арналған C# тілінің негізгі ұғымдарын біл.</p><ul class="lesson-preview"><li>C# және .NET ортасы</li><li>Айнымалылар мен типтер</li><li>Шарттар мен циклдер</li></ul><button class="primary-btn full" data-course="cs">Оқуды бастау →</button></article>
+        </div>
+      </section>
+
+      <section id="lesson" class="page">
+        <div class="lesson-layout">
+          <aside class="lesson-sidebar panel"><button class="back-link" data-go="courses">← Курстарға қайту</button><div class="lesson-course-name" id="lessonCourseName">C тілі</div><div class="lesson-progress"><div class="progress-line"><i id="lessonProgressBar"></i></div><small id="lessonProgressText">0 / 6 сабақ аяқталды</small></div><div id="lessonList" class="lesson-list"></div></aside>
+          <article class="lesson-content panel"><div class="eyebrow" id="lessonKicker">1-САБАҚ · КІРІСПЕ</div><h1 id="lessonTitle">C тіліне кіріспе</h1><div id="lessonBody"></div><div class="lesson-actions"><button class="outline-btn" id="prevLesson">← Алдыңғы</button><button class="primary-btn" id="completeLesson">Сабақты аяқтау ✓</button><button class="outline-btn" id="nextLesson">Келесі →</button></div></article>
+        </div>
+      </section>
+
+      <section id="practice" class="page">
+        <div class="page-title"><div class="eyebrow">БІЛІМДІ БЕКІТ</div><h1>Практикалық тапсырмалар</h1><p>Тапсырманы оқып, өз редакторыңда код жазып көр. Дайын болған соң шешім үлгісін аш.</p></div>
+        <div class="practice-list">
+          <article class="practice-card panel"><div class="task-number">01</div><div class="task-info"><span class="tag">C · БАСТАУШЫ</span><h3>Экранға сәлемдесу шығару</h3><p>Экранға <b>Hello, World!</b> мәтінін шығаратын бағдарлама жаз.</p><details><summary>Шешім үлгісін көрсету</summary><pre><code>#include &lt;stdio.h&gt;
+int main() {
+    printf("Hello, World!\\n");
+    return 0;
+}</code></pre></details></div><span class="task-time">5 мин</span></article>
+          <article class="practice-card panel"><div class="task-number">02</div><div class="task-info"><span class="tag purple-tag">C++ · БАСТАУШЫ</span><h3>Екі санның қосындысы</h3><p>Екі бүтін санды енгізіп, олардың қосындысын экранға шығар.</p><details><summary>Шешім үлгісін көрсету</summary><pre><code>#include &lt;iostream&gt;
+int main() {
+    int a, b;
+    std::cin &gt;&gt; a &gt;&gt; b;
+    std::cout &lt;&lt; a + b;
+    return 0;
+}</code></pre></details></div><span class="task-time">10 мин</span></article>
+          <article class="practice-card panel"><div class="task-number">03</div><div class="task-info"><span class="tag blue-tag">C# · БАСТАУШЫ</span><h3>Жұп немесе тақ сан</h3><p>Берілген санның жұп не тақ екенін анықтайтын бағдарлама жаз.</p><details><summary>Шешім үлгісін көрсету</summary><pre><code>int number = int.Parse(Console.ReadLine());
+if (number % 2 == 0)
+    Console.WriteLine("Жұп сан");
+else
+    Console.WriteLine("Тақ сан");</code></pre></details></div><span class="task-time">10 мин</span></article>
+        </div>
+      </section>
+
+      <section id="quiz" class="page">
+        <div class="page-title"><div class="eyebrow">ӨЗІҢДІ ТЕКСЕР</div><h1>Білім тесті</h1><p>Сұрақтарға жауап бер. Соңында нәтижеңді көресің.</p></div>
+        <div class="quiz-wrap panel"><div class="quiz-top"><span class="tag">БАҒДАРЛАМАЛАУ НЕГІЗДЕРІ</span><span id="quizCount">1 / 5</span></div><div class="quiz-progress"><i id="quizBar"></i></div><h2 id="questionText">C тілінде экранға мәтін шығару үшін қандай функция қолданылады?</h2><div id="answers" class="answers"></div><div id="quizFeedback" class="quiz-feedback"></div><div class="quiz-controls"><button class="outline-btn" id="restartQuiz">Қайта бастау</button><button class="primary-btn" id="nextQuestion" disabled>Келесі сұрақ →</button></div></div>
+      </section>
+
+      <section id="progress" class="page">
+        <div class="page-title"><div class="eyebrow">СЕНІҢ ЖЕТІСТІГІҢ</div><h1>Менің нәтижем</h1><p>Оқу барысың осы құрылғыда сақталады.</p></div>
+        <div class="progress-overview"><div class="panel overview-card"><small>Аяқталған сабақтар</small><b id="completedTotal">0</b><span>18 сабақтың ішінен</span></div><div class="panel overview-card"><small>Жалпы прогресс</small><b id="overallPercent">0%</b><span>Барлық курстар бойынша</span></div><div class="panel overview-card"><small>Тест нәтижесі</small><b id="bestQuiz">—</b><span>Соңғы тест ұпайы</span></div></div>
+        <div class="panel progress-detail"><h2>Курстар бойынша прогресс</h2><div id="progressRows"></div></div>
+      </section>
+
+      <footer><span>© 2025 CodeMaster Academy</span><span>Үйрен · Тәжірибе жаса · Дамы</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
